@@ -6,4 +6,4 @@
 
 ## 診断結果
 
-[こちら](Results)
+[こちら](https://gist.github.com/OMOCHI2008/7ff2c7c0564a49305840746b8a9e04d5)
